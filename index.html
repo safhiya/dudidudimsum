@@ -22,16 +22,8 @@
       --border: #e4d5bc;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
       background: var(--bg);
@@ -39,18 +31,14 @@
       line-height: 1.6;
     }
 
-    /* Header / Hero */
-    header {
+    header.hero {
       background: linear-gradient(135deg, var(--olive) 0%, #8d9960 65%, var(--peach) 100%);
       color: #fffdf9;
-      padding: 2.5rem 1.5rem 3rem;
+      padding: 2.4rem 1.5rem 2.9rem;
       border-bottom: 4px solid var(--brown);
     }
 
-    .wrap {
-      max-width: 1120px;
-      margin: 0 auto;
-    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
 
     .top-bar {
       display: flex;
@@ -58,7 +46,7 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 0.75rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.4rem;
     }
 
     .brand-badge {
@@ -68,75 +56,46 @@
       border-radius: 999px;
       font-size: 0.78rem;
       font-weight: 800;
-      letter-spacing: 0.04em;
     }
 
     .hero h1 {
       font-family: 'Playfair Display', serif;
-      font-size: clamp(2.1rem, 5vw, 3.2rem);
+      font-size: clamp(2.1rem, 5vw, 3.1rem);
       line-height: 1.12;
       margin-bottom: 0.5rem;
-      text-shadow: 0 2px 12px rgba(54, 41, 22, 0.18);
     }
 
     .hero p {
       font-size: 1rem;
       max-width: 620px;
-      color: #fffaf2;
-      opacity: 0.96;
-      margin-bottom: 1.4rem;
+      margin-bottom: 1.35rem;
     }
 
-    .hero-actions {
-      display: flex;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-    }
+    .hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
 
     .btn {
       font-family: inherit;
       border: none;
       border-radius: 12px;
-      padding: 0.75rem 1.25rem;
+      padding: 0.72rem 1.2rem;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       cursor: pointer;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       gap: 0.4rem;
-      transition: transform 0.15s, background 0.2s, opacity 0.2s;
+      transition: transform 0.15s, background 0.2s;
     }
 
-    .btn:hover {
-      transform: translateY(-1px);
-    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-dark { background: var(--brown-dark); color: var(--bg); }
+    .btn-peach { background: var(--peach); color: var(--brown-dark); }
+    .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
 
-    .btn-dark {
-      background: var(--brown-dark);
-      color: var(--bg);
-    }
-
-    .btn-peach {
-      background: var(--peach);
-      color: var(--brown-dark);
-    }
-
-    .btn-olive {
-      background: var(--olive-dark);
-      color: #fff;
-    }
-
-    .btn-outline {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    /* Main Grid Layout */
     .main-grid {
       max-width: 1120px;
-      margin: -1.6rem auto 3rem;
+      margin: -1.5rem auto 3rem;
       padding: 0 1.5rem;
       display: grid;
       grid-template-columns: 1.65fr 1fr;
@@ -144,56 +103,45 @@
       align-items: start;
     }
 
-    /* Menu Section */
     .panel {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 22px;
-      padding: 1.4rem;
+      padding: 1.35rem;
       box-shadow: 0 10px 30px rgba(109, 88, 54, 0.08);
     }
 
     .section-title {
       font-family: 'Playfair Display', serif;
-      font-size: 1.55rem;
+      font-size: 1.5rem;
       color: var(--brown-dark);
-      margin-bottom: 0.25rem;
+      margin-bottom: 0.2rem;
     }
 
     .section-sub {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--muted);
-      margin-bottom: 1.1rem;
+      margin-bottom: 1rem;
     }
 
-    .filters {
-      display: flex;
-      gap: 0.45rem;
-      flex-wrap: wrap;
-      margin-bottom: 1.25rem;
-    }
+    .filters { display: flex; gap: 0.45rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
 
     .chip {
       background: var(--surface-2);
       color: var(--brown);
       border: 1px solid var(--border);
-      padding: 0.45rem 0.85rem;
+      padding: 0.42rem 0.82rem;
       border-radius: 999px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.2s;
     }
 
-    .chip.active {
-      background: var(--brown);
-      color: #fffdf9;
-      border-color: var(--brown);
-    }
+    .chip.active { background: var(--brown); color: #fffdf9; border-color: var(--brown); }
 
     .menu-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
       gap: 1rem;
     }
 
@@ -204,22 +152,19 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .menu-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 22px rgba(109, 88, 54, 0.12);
     }
 
     .img-wrap {
       position: relative;
       height: 145px;
-      background: var(--surface-2);
+      background: linear-gradient(145deg, #f5ebd8, #ead8b9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       overflow: hidden;
     }
 
-    .img-wrap img {
+    .img-wrap img.custom-photo {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -232,147 +177,101 @@
       left: 8px;
       background: var(--peach);
       color: var(--brown-dark);
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 800;
-      padding: 0.22rem 0.6rem;
+      padding: 0.2rem 0.55rem;
       border-radius: 999px;
-      border: 1px solid rgba(54, 41, 22, 0.15);
+      z-index: 2;
     }
 
     .menu-body {
       padding: 0.9rem;
       display: flex;
       flex-direction: column;
-      gap: 0.4rem;
+      gap: 0.38rem;
       flex: 1;
     }
 
     .menu-cat {
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 800;
       text-transform: uppercase;
       color: var(--olive-dark);
-      letter-spacing: 0.04em;
     }
 
-    .menu-body h3 {
-      font-size: 0.98rem;
-      color: var(--brown-dark);
-      line-height: 1.3;
-    }
-
-    .menu-body p {
-      font-size: 0.8rem;
-      color: var(--muted);
-      flex: 1;
-    }
+    .menu-body h3 { font-size: 0.96rem; color: var(--brown-dark); line-height: 1.3; }
+    .menu-body p { font-size: 0.79rem; color: var(--muted); flex: 1; }
 
     .menu-foot {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding-top: 0.55rem;
+      padding-top: 0.5rem;
       border-top: 1px dashed var(--border);
-      margin-top: 0.25rem;
     }
 
-    .price {
-      font-weight: 800;
-      font-size: 0.95rem;
-      color: var(--brown-dark);
-    }
+    .price { font-weight: 800; font-size: 0.92rem; color: var(--brown-dark); }
 
     .add-btn {
       background: var(--olive);
       color: #fffdf9;
       border: none;
       border-radius: 9px;
-      padding: 0.42rem 0.75rem;
+      padding: 0.4rem 0.72rem;
       font-family: inherit;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       cursor: pointer;
     }
 
-    .add-btn:hover {
-      background: var(--olive-dark);
-    }
+    .sidebar { display: flex; flex-direction: column; gap: 1.3rem; position: sticky; top: 1rem; }
 
-    /* Sidebar: Order Input & Queue */
-    .sidebar {
-      display: flex;
-      flex-direction: column;
-      gap: 1.4rem;
-      position: sticky;
-      top: 1rem;
-    }
-
-    .form-group {
-      margin-bottom: 0.85rem;
-    }
-
+    .form-group { margin-bottom: 0.8rem; }
     .form-group label {
       display: block;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       color: var(--brown-dark);
-      margin-bottom: 0.32rem;
+      margin-bottom: 0.3rem;
     }
 
-    .form-group input,
-    .form-group select {
+    .form-group input, .form-group select {
       width: 100%;
       background: #fffdf9;
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 0.6rem 0.75rem;
+      padding: 0.58rem 0.72rem;
       font-family: inherit;
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--text);
     }
 
-    .row-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.65rem;
-    }
+    .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
 
     .cart-list {
       background: var(--surface-2);
       border-radius: 14px;
-      padding: 0.75rem;
-      margin-bottom: 0.9rem;
-      max-height: 220px;
+      padding: 0.7rem;
+      margin-bottom: 0.85rem;
+      max-height: 210px;
       overflow-y: auto;
     }
 
-    .cart-empty {
-      font-size: 0.84rem;
-      color: var(--muted);
-      text-align: center;
-      padding: 0.75rem 0;
-    }
+    .cart-empty { font-size: 0.82rem; color: var(--muted); text-align: center; padding: 0.7rem 0; }
 
     .cart-item {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 0.5rem;
-      padding: 0.45rem 0;
+      padding: 0.4rem 0;
       border-bottom: 1px solid var(--border);
-      font-size: 0.84rem;
+      font-size: 0.82rem;
     }
 
-    .cart-item:last-child {
-      border-bottom: none;
-    }
+    .cart-item:last-child { border-bottom: none; }
 
-    .qty-controls {
-      display: flex;
-      align-items: center;
-      gap: 0.35rem;
-    }
-
+    .qty-controls { display: flex; align-items: center; gap: 0.35rem; }
     .qty-btn {
       width: 24px;
       height: 24px;
@@ -386,11 +285,10 @@
     .total-box {
       display: flex;
       justify-content: space-between;
-      align-items: center;
       font-weight: 800;
-      font-size: 1rem;
+      font-size: 0.98rem;
       color: var(--brown-dark);
-      margin-bottom: 0.9rem;
+      margin-bottom: 0.85rem;
       padding-top: 0.5rem;
       border-top: 1px solid var(--border);
     }
@@ -400,63 +298,43 @@
       background: rgba(165, 175, 121, 0.25);
       border: 1.5px solid var(--olive-dark);
       border-radius: 14px;
-      padding: 0.85rem;
-      margin-top: 0.85rem;
-      font-size: 0.86rem;
+      padding: 0.8rem;
+      margin-top: 0.8rem;
+      font-size: 0.84rem;
     }
 
-    .queue-banner.show {
-      display: block;
-    }
+    .queue-banner.show { display: block; }
 
-    .queue-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-      margin-top: 0.6rem;
-    }
+    .queue-list { display: flex; flex-direction: column; gap: 0.55rem; margin-top: 0.55rem; }
 
     .queue-row {
       background: #fffdf9;
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 0.65rem 0.8rem;
+      padding: 0.6rem 0.75rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 0.6rem;
-      font-size: 0.83rem;
+      gap: 0.5rem;
+      font-size: 0.82rem;
     }
 
     .q-num {
       background: var(--brown);
       color: #fffdf9;
       font-weight: 800;
-      padding: 0.25rem 0.55rem;
+      padding: 0.22rem 0.52rem;
       border-radius: 8px;
-      font-size: 0.76rem;
-      white-space: nowrap;
+      font-size: 0.74rem;
     }
 
-    .q-meta {
-      color: var(--muted);
-      font-size: 0.76rem;
-    }
+    .q-meta { color: var(--muted); font-size: 0.74rem; }
 
-    footer {
-      text-align: center;
-      padding: 1.8rem 1.5rem 2.5rem;
-      color: var(--muted);
-      font-size: 0.84rem;
-    }
+    footer { text-align: center; padding: 1.6rem 1.5rem 2.4rem; color: var(--muted); font-size: 0.82rem; }
 
     @media (max-width: 900px) {
-      .main-grid {
-        grid-template-columns: 1fr;
-      }
-      .sidebar {
-        position: static;
-      }
+      .main-grid { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
     }
   </style>
 </head>
@@ -469,7 +347,7 @@
         <span class="brand-badge" id="nextQueuePreview">Antrian Berikutnya: #01</span>
       </div>
       <h1>Du Di Du Dimsum</h1>
-      <p>Dimsum hangat kukus, mentai, goreng, sampai paket rame-rame. Input pesanan pelanggan makin cepat, antrian kelihatan jelas, dan langsung kirim ke WhatsApp.</p>
+      <p>Dimsum hangat kukus, mentai, goreng, sampai paket rame-rame. Input pesanan pelanggan, pantau nomor &amp; urutan antrian, lalu kirim ke WhatsApp.</p>
       <div class="hero-actions">
         <a href="#katalog" class="btn btn-dark">Lihat Menu &amp; Best Seller</a>
         <a href="#form-pesanan" class="btn btn-peach">Input Pesanan Pelanggan</a>
@@ -478,12 +356,11 @@
   </header>
 
   <div class="main-grid">
-    <!-- Katalog Menu -->
     <section class="panel" id="katalog">
       <h2 class="section-title">Daftar Menu Dimsum</h2>
-      <p class="section-sub">Varian klasik mulai Rp25.000, mentai mulai Rp30.000, dan tiap menu/porsi naik bertahap sesuai ukuran.</p>
+      <p class="section-sub">Klasik mulai Rp25.000, mentai mulai Rp30.000, dan tiap menu/porsi naik bertahap.</p>
 
-      <div class="filters" id="filterChips">
+      <div class="filters">
         <button class="chip active" onclick="filterMenu('all', this)">Semua</button>
         <button class="chip" onclick="filterMenu('bestseller', this)">Best Seller</button>
         <button class="chip" onclick="filterMenu('klasik', this)">Klasik Kukus</button>
@@ -495,11 +372,10 @@
       <div class="menu-grid" id="menuGrid"></div>
     </section>
 
-    <!-- Kolom Kanan: Form Input Pesanan + Urutan Antrian -->
     <aside class="sidebar">
       <section class="panel" id="form-pesanan">
         <h2 class="section-title">Input Pesanan Pelanggan</h2>
-        <p class="section-sub">Isi data pelanggan, pilih waktu &amp; metode, lalu kirim ke WhatsApp.</p>
+        <p class="section-sub">Isi nama, pilih jadwal &amp; metode, lalu kirim ke WhatsApp.</p>
 
         <div class="form-group">
           <label for="custName">Nama Pelanggan</label>
@@ -549,205 +425,122 @@
         <div class="queue-banner" id="queueBanner"></div>
       </section>
 
-      <section class="panel" id="antrian-panel">
+      <section class="panel">
         <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem;">
           <div>
-            <h2 class="section-title" style="font-size: 1.25rem;">Urutan Antrian Pesanan</h2>
+            <h2 class="section-title" style="font-size: 1.2rem;">Urutan Antrian Pesanan</h2>
             <p class="section-sub" style="margin-bottom: 0;">Nama pembeli disamarkan otomatis.</p>
           </div>
-          <button class="btn btn-outline" style="padding: 0.35rem 0.65rem; font-size: 0.75rem;" onclick="resetQueue()">Reset</button>
+          <button class="btn btn-outline" style="padding: 0.35rem 0.65rem; font-size: 0.74rem;" onclick="resetQueue()">Reset</button>
         </div>
-
         <div class="queue-list" id="queueList"></div>
       </section>
     </aside>
   </div>
 
   <footer>
-    <p>Du Di Du Dimsum • Du Di Du Di Dam Dam • Dibuat untuk input pesanan &amp; antrian dimsum</p>
+    <p>Du Di Du Dimsum • Du Di Du Di Dam Dam</p>
   </footer>
 
   <script>
     const WA_NUMBER = "6281372536999";
 
-    // Dimsum-only images (sourced via Wikimedia / Unsplash dimsum queries)
+    function dimsumSvg(type) {
+      const shapes = {
+        siomay: `
+          <ellipse cx="90" cy="96" rx="46" ry="12" fill="#d9c39e"/>
+          <path d="M52 54 L60 92 Q90 100 120 92 L128 54 Z" fill="#f7d377" stroke="#b98a2e" stroke-width="2.5"/>
+          <ellipse cx="90" cy="54" rx="38" ry="13" fill="#e89a78" stroke="#b98a2e" stroke-width="2.5"/>
+          <circle cx="90" cy="53" r="6" fill="#e0533c"/>
+          <circle cx="76" cy="55" r="4" fill="#74804a"/>
+          <circle cx="104" cy="55" r="4" fill="#74804a"/>
+        `,
+        hakau: `
+          <ellipse cx="90" cy="94" rx="44" ry="11" fill="#d9c39e"/>
+          <path d="M48 86 Q52 46 90 44 Q128 46 132 86 Q90 96 48 86 Z" fill="#fff6e0" fill-opacity="0.88" stroke="#c7ad7f" stroke-width="2.2"/>
+          <path d="M68 48 L72 86 M90 45 L90 88 M112 48 L108 86" stroke="#e99f7d" stroke-width="2" stroke-linecap="round"/>
+        `,
+        bakpau: `
+          <ellipse cx="90" cy="95" rx="45" ry="11" fill="#d9c39e"/>
+          <path d="M46 86 C46 52 72 42 90 42 C108 42 134 52 134 86 C112 94 68 94 46 86 Z" fill="#fffdf7" stroke="#c9b89c" stroke-width="2.2"/>
+          <path d="M84 43 Q90 36 96 43" fill="none" stroke="#c9b89c" stroke-width="2.2" stroke-linecap="round"/>
+        `,
+        ceker: `
+          <ellipse cx="90" cy="96" rx="46" ry="11" fill="#d9c39e"/>
+          <path d="M54 84 Q90 96 126 84 L120 60 Q90 50 60 60 Z" fill="#7a3e26" stroke="#4f2514" stroke-width="2"/>
+          <circle cx="75" cy="70" r="4" fill="#e99f7d"/>
+          <circle cx="102" cy="72" r="4" fill="#e99f7d"/>
+        `,
+        xlb: `
+          <ellipse cx="90" cy="95" rx="44" ry="11" fill="#d9c39e"/>
+          <path d="M50 86 Q54 48 90 40 Q126 48 130 86 Q90 96 50 86 Z" fill="#fae3a8" stroke="#b98a2e" stroke-width="2.2"/>
+          <path d="M83 41 L90 34 L97 41" fill="none" stroke="#b98a2e" stroke-width="2.2"/>
+        `,
+        mentai: `
+          <ellipse cx="90" cy="96" rx="46" ry="12" fill="#d9c39e"/>
+          <path d="M52 56 L60 92 Q90 100 120 92 L128 56 Z" fill="#f7d377" stroke="#b98a2e" stroke-width="2.2"/>
+          <ellipse cx="90" cy="55" rx="39" ry="14" fill="#f4a28c" stroke="#c86b52" stroke-width="2"/>
+          <path d="M64 53 Q77 45 90 53 T116 53" fill="none" stroke="#d95338" stroke-width="2.5" stroke-linecap="round"/>
+          <rect x="83" y="49" width="14" height="5" rx="1.5" fill="#2d3828"/>
+        `,
+        keju: `
+          <ellipse cx="90" cy="96" rx="46" ry="12" fill="#d9c39e"/>
+          <path d="M52 56 L60 92 Q90 100 120 92 L128 56 Z" fill="#f7d377" stroke="#b98a2e" stroke-width="2.2"/>
+          <ellipse cx="90" cy="55" rx="38" ry="13" fill="#ffd166" stroke="#d49b27" stroke-width="2"/>
+          <circle cx="80" cy="54" r="3.5" fill="#e0533c"/>
+          <circle cx="100" cy="55" r="3.5" fill="#e0533c"/>
+        `,
+        chili: `
+          <ellipse cx="90" cy="96" rx="46" ry="12" fill="#d9c39e"/>
+          <path d="M52 56 L60 92 Q90 100 120 92 L128 56 Z" fill="#f7d377" stroke="#b98a2e" stroke-width="2.2"/>
+          <ellipse cx="90" cy="55" rx="38" ry="13" fill="#c93b2b" stroke="#8a2014" stroke-width="2"/>
+          <circle cx="78" cy="54" r="2.5" fill="#ffd166"/>
+          <circle cx="95" cy="57" r="2.5" fill="#ffd166"/>
+        `,
+        goreng: `
+          <ellipse cx="90" cy="95" rx="46" ry="11" fill="#d9c39e"/>
+          <rect x="50" y="56" width="80" height="28" rx="12" fill="#e39d42" stroke="#9e6216" stroke-width="2.2"/>
+          <circle cx="72" cy="70" r="3" fill="#fff5e4"/>
+          <circle cx="92" cy="68" r="3" fill="#fff5e4"/>
+          <circle cx="110" cy="72" r="3" fill="#fff5e4"/>
+        `,
+        paket: `
+          <rect x="44" y="50" width="92" height="44" rx="10" fill="#fffdf7" stroke="#6d5836" stroke-width="2.4"/>
+          <circle cx="72" cy="72" r="11" fill="#f7d377" stroke="#b98a2e" stroke-width="2"/>
+          <circle cx="90" cy="72" r="11" fill="#f4a28c" stroke="#c86b52" stroke-width="2"/>
+          <circle cx="108" cy="72" r="11" fill="#a5af79" stroke="#74804a" stroke-width="2"/>
+        `
+      };
+      return `<svg viewBox="0 0 180 120" width="180" height="120" role="img" aria-label="Ilustrasi dimsum">${shapes[type] || shapes.siomay}</svg>`;
+    }
+
     const menus = [
-      // Klasik Kukus (mulai Rp25.000, naik bertahap +3rb ke atas)
-      {
-        id: "siomay-4",
-        name: "Siomay Ayam / Ayam Udang (Isi 4)",
-        cat: "klasik",
-        catLabel: "Varian Klasik Kukus",
-        price: 25000,
-        bestSeller: true,
-        desc: "Varian paling aman & laris dengan wortel, jamur kuping, crab stick, atau edamame.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Siomay_bandung.jpg/640px-Siomay_bandung.jpg"
-      },
-      {
-        id: "hakau-4",
-        name: "Hakau Kukus (Isi 4)",
-        cat: "klasik",
-        catLabel: "Varian Klasik Kukus",
-        price: 28000,
-        bestSeller: false,
-        desc: "Dimsum udang berkulit tipis bening dengan tekstur kenyal.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Har_gow_dim_sum.jpg/640px-Har_gow_dim_sum.jpg"
-      },
-      {
-        id: "bakpau-4",
-        name: "Bakpau Mini Kukus (Isi 4)",
-        cat: "klasik",
-        catLabel: "Varian Klasik Kukus",
-        price: 31000,
-        bestSeller: false,
-        desc: "Roti kukus lembut dengan isian manis atau gurih (ayam charsiu, cokelat, atau kacang).",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Char_siu_bao.jpg/640px-Char_siu_bao.jpg"
-      },
-      {
-        id: "ceker-kukus",
-        name: "Ceker Ayam Kukus",
-        cat: "klasik",
-        catLabel: "Varian Klasik Kukus",
-        price: 34000,
-        bestSeller: false,
-        desc: "Dimasak empuk dengan bumbu gurih pedas atau saus hitam.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Chicken_feet_dim_sum.jpg/640px-Chicken_feet_dim_sum.jpg"
-      },
-      {
-        id: "xlb-4",
-        name: "Xiao Long Bao (Isi 4)",
-        cat: "klasik",
-        catLabel: "Varian Klasik Kukus",
-        price: 37000,
-        bestSeller: false,
-        desc: "Dimsum kukus berisi daging dan kaldu gurih di dalamnya.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Xiao_long_bao_1.jpg/640px-Xiao_long_bao_1.jpg"
-      },
+      { id: "siomay-4", name: "Siomay Ayam / Ayam Udang (Isi 4)", cat: "klasik", catLabel: "Varian Klasik Kukus", price: 25000, bestSeller: true, art: "siomay", photo: "", desc: "Varian paling aman & laris dengan wortel, jamur kuping, crab stick, atau edamame." },
+      { id: "hakau-4", name: "Hakau Kukus (Isi 4)", cat: "klasik", catLabel: "Varian Klasik Kukus", price: 28000, bestSeller: false, art: "hakau", photo: "", desc: "Dimsum udang berkulit tipis bening dengan tekstur kenyal." },
+      { id: "bakpau-4", name: "Bakpau Mini Kukus (Isi 4)", cat: "klasik", catLabel: "Varian Klasik Kukus", price: 31000, bestSeller: false, art: "bakpau", photo: "", desc: "Roti kukus lembut dengan isian manis atau gurih (ayam charsiu, cokelat, atau kacang)." },
+      { id: "ceker-kukus", name: "Ceker Ayam Kukus", cat: "klasik", catLabel: "Varian Klasik Kukus", price: 34000, bestSeller: false, art: "ceker", photo: "", desc: "Dimasak empuk dengan bumbu gurih pedas atau saus hitam." },
+      { id: "xlb-4", name: "Xiao Long Bao (Isi 4)", cat: "klasik", catLabel: "Varian Klasik Kukus", price: 37000, bestSeller: false, art: "xlb", photo: "", desc: "Dimsum kukus berisi daging dan kaldu gurih di dalamnya." },
 
-      // Kekinian & Topping (Mentai mulai Rp30.000, naik bertahap)
-      {
-        id: "mentai-4",
-        name: "Dimsum Mentai (Isi 4)",
-        cat: "kekinian",
-        catLabel: "Varian Kekinian & Topping",
-        price: 30000,
-        bestSeller: true,
-        desc: "Dimsum kukus dengan siraman saus mentai creamy di-torch + taburan nori atau bon cabe.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Dim_sum_steamer.jpg/640px-Dim_sum_steamer.jpg"
-      },
-      {
-        id: "kriuk-mentai",
-        name: "Dimsum Kriuk Mentai (Isi 4)",
-        cat: "kekinian",
-        catLabel: "Varian Kekinian & Topping",
-        price: 34000,
-        bestSeller: false,
-        desc: "Versi digoreng garing lalu diberi saus mentai dan di-torch agar ada aroma smoky.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Siomay_bandung.jpg/640px-Siomay_bandung.jpg"
-      },
-      {
-        id: "keju-tobiko",
-        name: "Dimsum Keju / Tobiko (Isi 4)",
-        cat: "kekinian",
-        catLabel: "Varian Kekinian & Topping",
-        price: 38000,
-        bestSeller: false,
-        desc: "Tambahan lelehan keju atau tobiko di atasnya untuk rasa gurih yang lebih kaya.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Dim_sum_steamer.jpg/640px-Dim_sum_steamer.jpg"
-      },
-      {
-        id: "chili-oil",
-        name: "Dimsum Pedas Chili Oil (Isi 4)",
-        cat: "kekinian",
-        catLabel: "Varian Kekinian & Topping",
-        price: 41000,
-        bestSeller: false,
-        desc: "Cocok untuk pencinta pedas dengan siraman minyak cabai aromatik.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Xiao_long_bao_1.jpg/640px-Xiao_long_bao_1.jpg"
-      },
+      { id: "mentai-4", name: "Dimsum Mentai (Isi 4)", cat: "kekinian", catLabel: "Varian Kekinian & Topping", price: 30000, bestSeller: true, art: "mentai", photo: "", desc: "Dimsum kukus dengan siraman saus mentai creamy di-torch + nori atau bon cabe." },
+      { id: "kriuk-mentai", name: "Dimsum Kriuk Mentai (Isi 4)", cat: "kekinian", catLabel: "Varian Kekinian & Topping", price: 34000, bestSeller: false, art: "mentai", photo: "", desc: "Versi digoreng garing lalu diberi saus mentai dan di-torch agar ada aroma smoky." },
+      { id: "keju-tobiko", name: "Dimsum Keju / Tobiko (Isi 4)", cat: "kekinian", catLabel: "Varian Kekinian & Topping", price: 38000, bestSeller: false, art: "keju", photo: "", desc: "Tambahan lelehan keju atau tobiko di atasnya untuk rasa gurih yang lebih kaya." },
+      { id: "chili-oil", name: "Dimsum Pedas Chili Oil (Isi 4)", cat: "kekinian", catLabel: "Varian Kekinian & Topping", price: 41000, bestSeller: false, art: "chili", photo: "", desc: "Cocok untuk pencinta pedas dengan siraman minyak cabai aromatik." },
 
-      // Goreng & Pendamping
-      {
-        id: "lumpia-tahu",
-        name: "Lumpia Kulit Tahu / Chicken Shrimp Roll",
-        cat: "goreng",
-        catLabel: "Varian Goreng & Pendamping",
-        price: 33000,
-        bestSeller: false,
-        desc: "Digoreng renyah di luar dan lembut di dalam.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Har_gow_dim_sum.jpg/640px-Har_gow_dim_sum.jpg"
-      },
-      {
-        id: "goreng-lumer",
-        name: "Dimsum Goreng Lumer",
-        cat: "goreng",
-        catLabel: "Varian Goreng & Pendamping",
-        price: 36000,
-        bestSeller: false,
-        desc: "Cocok dibuat paket mix bersama varian goreng lainnya.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Siomay_bandung.jpg/640px-Siomay_bandung.jpg"
-      },
-      {
-        id: "lo-mai-fan",
-        name: "Kue Lobak / Lo Mai Fan (Nasi Ketan Kukus)",
-        cat: "goreng",
-        catLabel: "Varian Goreng & Pendamping",
-        price: 40000,
-        bestSeller: false,
-        desc: "Menu pengenyang tambahan di daftar menu dengan aroma kukusan gurih.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Dim_sum_steamer.jpg/640px-Dim_sum_steamer.jpg"
-      },
+      { id: "lumpia-tahu", name: "Lumpia Kulit Tahu / Chicken Shrimp Roll", cat: "goreng", catLabel: "Varian Goreng & Pendamping", price: 33000, bestSeller: false, art: "goreng", photo: "", desc: "Digoreng renyah di luar dan lembut di dalam." },
+      { id: "goreng-lumer", name: "Dimsum Goreng Lumer", cat: "goreng", catLabel: "Varian Goreng & Pendamping", price: 36000, bestSeller: false, art: "goreng", photo: "", desc: "Cocok dibuat paket mix bersama varian goreng lainnya." },
+      { id: "lo-mai-fan", name: "Kue Lobak / Lo Mai Fan (Nasi Ketan Kukus)", cat: "goreng", catLabel: "Varian Goreng & Pendamping", price: 40000, bestSeller: false, art: "siomay", photo: "", desc: "Menu pengenyang tambahan di daftar menu dengan aroma kukusan gurih." },
 
-      // Paket Porsi & Mix (6, 8, 12, 20 makin banyak makin tinggi)
-      {
-        id: "paket-6",
-        name: "Paket Porsi Isi 6",
-        cat: "paket",
-        catLabel: "Ide Paket Jualan",
-        price: 42000,
-        bestSeller: false,
-        desc: "Porsi pas buat makan sendiri atau cemilan santai isi 6 pcs.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Dim_sum_steamer.jpg/640px-Dim_sum_steamer.jpg"
-      },
-      {
-        id: "paket-8",
-        name: "Paket Porsi Isi 8",
-        cat: "paket",
-        catLabel: "Ide Paket Jualan",
-        price: 53000,
-        bestSeller: false,
-        desc: "Lebih puas isi 8 pcs untuk sharing kecil.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Dim_sum_steamer.jpg/640px-Dim_sum_steamer.jpg"
-      },
-      {
-        id: "paket-12",
-        name: "Paket Mix Isi 12 (Best Seller)",
-        cat: "paket",
-        catLabel: "Ide Paket Jualan",
-        price: 76000,
-        bestSeller: true,
-        desc: "Kombinasi rasa & tekstur (kukus + goreng / mentai + keju) isi 12 pcs dalam satu boks.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Dim_sum_steamer.jpg/640px-Dim_sum_steamer.jpg"
-      },
-      {
-        id: "paket-20",
-        name: "Paket Rame-Rame Isi 20",
-        cat: "paket",
-        catLabel: "Ide Paket Jualan",
-        price: 118000,
-        bestSeller: false,
-        desc: "Paket porsi besar isi 20 pcs untuk kumpul keluarga, teman, atau acara.",
-        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Dim_sum_steamer.jpg/640px-Dim_sum_steamer.jpg"
-      }
+      { id: "paket-6", name: "Paket Porsi Isi 6", cat: "paket", catLabel: "Ide Paket Jualan", price: 42000, bestSeller: false, art: "paket", photo: "", desc: "Porsi pas buat makan sendiri atau cemilan santai isi 6 pcs." },
+      { id: "paket-8", name: "Paket Porsi Isi 8", cat: "paket", catLabel: "Ide Paket Jualan", price: 53000, bestSeller: false, art: "paket", photo: "", desc: "Lebih puas isi 8 pcs untuk sharing kecil." },
+      { id: "paket-12", name: "Paket Mix Isi 12 (Best Seller)", cat: "paket", catLabel: "Ide Paket Jualan", price: 76000, bestSeller: true, art: "paket", photo: "", desc: "Kombinasi rasa & tekstur (kukus + goreng / mentai + keju) isi 12 pcs dalam satu boks." },
+      { id: "paket-20", name: "Paket Rame-Rame Isi 20", cat: "paket", catLabel: "Ide Paket Jualan", price: 118000, bestSeller: false, art: "paket", photo: "", desc: "Paket porsi besar isi 20 pcs untuk kumpul keluarga, teman, atau acara." }
     ];
 
     let currentFilter = "all";
     let cart = [];
     let queueData = JSON.parse(localStorage.getItem("dudidu_queue") || "[]");
 
-    function formatRp(num) {
-      return "Rp" + Number(num).toLocaleString("id-ID");
-    }
+    function formatRp(num) { return "Rp" + Number(num).toLocaleString("id-ID"); }
 
     function maskName(rawName) {
       const clean = rawName.trim();
@@ -757,9 +550,7 @@
         const w = parts[0];
         return w.slice(0, 2) + "*".repeat(Math.max(2, w.length - 2));
       }
-      const first = parts[0];
-      const lastInitial = parts[parts.length - 1][0].toUpperCase();
-      return `${first.slice(0, 3)}*** ${lastInitial}.`;
+      return `${parts[0].slice(0, 3)}*** ${parts[parts.length - 1][0].toUpperCase()}.`;
     }
 
     function filterMenu(cat, btn) {
@@ -777,34 +568,37 @@
         return m.cat === currentFilter;
       });
 
-      grid.innerHTML = list.map(item => `
-        <article class="menu-card">
-          <div class="img-wrap">
-            <img src="${item.img}" alt="${item.name}" loading="lazy" />
-            ${item.bestSeller ? `<span class="bestseller-tag">BEST SELLER</span>` : ""}
-          </div>
-          <div class="menu-body">
-            <span class="menu-cat">${item.catLabel}</span>
-            <h3>${item.name}</h3>
-            <p>${item.desc}</p>
-            <div class="menu-foot">
-              <span class="price">${formatRp(item.price)}</span>
-              <button class="add-btn" onclick="addToCart('${item.id}')">+ Tambah</button>
+      grid.innerHTML = list.map(item => {
+        const visual = item.photo
+          ? `<img class="custom-photo" src="${item.photo}" alt="${item.name}" />`
+          : dimsumSvg(item.art);
+
+        return `
+          <article class="menu-card">
+            <div class="img-wrap">
+              ${visual}
+              ${item.bestSeller ? `<span class="bestseller-tag">BEST SELLER</span>` : ""}
             </div>
-          </div>
-        </article>
-      `).join("");
+            <div class="menu-body">
+              <span class="menu-cat">${item.catLabel}</span>
+              <h3>${item.name}</h3>
+              <p>${item.desc}</p>
+              <div class="menu-foot">
+                <span class="price">${formatRp(item.price)}</span>
+                <button class="add-btn" onclick="addToCart('${item.id}')">+ Tambah</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
     }
 
     function addToCart(id) {
       const foundMenu = menus.find(m => m.id === id);
       if (!foundMenu) return;
       const existing = cart.find(c => c.id === id);
-      if (existing) {
-        existing.qty++;
-      } else {
-        cart.push({ ...foundMenu, qty: 1 });
-      }
+      if (existing) existing.qty++;
+      else cart.push({ ...foundMenu, qty: 1 });
       renderCart();
     }
 
@@ -812,22 +606,18 @@
       const idx = cart.findIndex(c => c.id === id);
       if (idx === -1) return;
       cart[idx].qty += delta;
-      if (cart[idx].qty <= 0) {
-        cart.splice(idx, 1);
-      }
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
       renderCart();
     }
 
     function renderCart() {
       const box = document.getElementById("cartList");
       const totalEl = document.getElementById("totalPrice");
-
       if (cart.length === 0) {
         box.innerHTML = `<div class="cart-empty">Belum ada menu dipilih. Klik <b>+ Tambah</b> di katalog.</div>`;
         totalEl.textContent = "Rp0";
         return;
       }
-
       let total = 0;
       box.innerHTML = cart.map(item => {
         const sub = item.price * item.qty;
@@ -836,7 +626,7 @@
           <div class="cart-item">
             <div>
               <b>${item.name}</b><br/>
-              <span style="color: var(--muted); font-size: 0.76rem;">${formatRp(sub)}</span>
+              <span style="color: var(--muted); font-size: 0.75rem;">${formatRp(sub)}</span>
             </div>
             <div class="qty-controls">
               <button class="qty-btn" onclick="changeQty('${item.id}', -1)">-</button>
@@ -846,20 +636,17 @@
           </div>
         `;
       }).join("");
-
       totalEl.textContent = formatRp(total);
     }
 
     function renderQueue() {
       const nextNum = String(queueData.length + 1).padStart(2, "0");
       document.getElementById("nextQueuePreview").textContent = `Antrian Berikutnya: #${nextNum}`;
-
       const listEl = document.getElementById("queueList");
       if (queueData.length === 0) {
         listEl.innerHTML = `<div class="cart-empty">Belum ada antrian tercatat di perangkat ini.</div>`;
         return;
       }
-
       listEl.innerHTML = queueData.map(q => `
         <div class="queue-row">
           <div>
@@ -873,14 +660,8 @@
 
     function submitOrderWA() {
       const rawName = document.getElementById("custName").value.trim();
-      if (!rawName) {
-        alert("Isi dulu nama pelanggannya ya!");
-        return;
-      }
-      if (cart.length === 0) {
-        alert("Pilih minimal 1 menu dimsum dulu ya!");
-        return;
-      }
+      if (!rawName) { alert("Isi dulu nama pelanggannya ya!"); return; }
+      if (cart.length === 0) { alert("Pilih minimal 1 menu dimsum dulu ya!"); return; }
 
       const queueNum = String(queueData.length + 1).padStart(2, "0");
       const masked = maskName(rawName);
@@ -895,15 +676,7 @@
         return `- ${item.name} x${item.qty} (${formatRp(sub)})`;
       }).join("\n");
 
-      const newEntry = {
-        number: queueNum,
-        maskedName: masked,
-        day,
-        slot,
-        delivery
-      };
-
-      queueData.push(newEntry);
+      queueData.push({ number: queueNum, maskedName: masked, day, slot, delivery });
       localStorage.setItem("dudidu_queue", JSON.stringify(queueData));
       renderQueue();
 
@@ -928,7 +701,6 @@ ${itemLines}
 Total: ${formatRp(total)}`;
 
       window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, "_blank");
-
       cart = [];
       document.getElementById("custName").value = "";
       renderCart();
